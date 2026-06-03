@@ -1,0 +1,190 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c1c1c);
+  background-size:400% 400%;
+
+  animation:bgAnimation 10s ease infinite;
+
+  color:white;
+}
+
+@keyframes bgAnimation{
+
+  0%{
+    background-position:0% 50%;
+  }
+
+  50%{
+    background-position:100% 50%;
+  }
+
+  100%{
+    background-position:0% 50%;
+  }
+}
+
+.container{
+
+  width:400px;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(15px);
+
+  box-shadow:0 8px 32px rgba(0,0,0,0.4);
+
+  text-align:center;
+}
+
+h1{
+
+  margin-bottom:25px;
+
+  letter-spacing:3px;
+}
+
+.circle{
+
+  width:250px;
+  height:250px;
+
+  border-radius:50%;
+
+  border:8px solid #00e5ff;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  margin:0 auto 30px;
+
+  box-shadow:
+  0 0 20px #00e5ff,
+  0 0 40px #00e5ff;
+}
+
+#display{
+
+  font-size:40px;
+  font-weight:bold;
+}
+
+.buttons{
+
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+
+  gap:10px;
+}
+
+button{
+
+  padding:12px 22px;
+
+  border:none;
+
+  border-radius:30px;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  color:white;
+}
+
+button:hover{
+
+  transform:translateY(-3px) scale(1.05);
+}
+
+#start{
+  background:#00c853;
+}
+
+#pause{
+  background:#ffab00;
+}
+
+#reset{
+  background:#d50000;
+}
+
+#lap{
+  background:#2962ff;
+}
+
+.lap-container{
+
+  margin-top:30px;
+}
+
+.lap-container h2{
+
+  margin-bottom:15px;
+}
+
+#laps{
+
+  max-height:180px;
+
+  overflow-y:auto;
+
+  list-style:none;
+}
+
+#laps li{
+
+  background:rgba(255,255,255,0.1);
+
+  padding:10px;
+
+  border-radius:10px;
+
+  margin-bottom:10px;
+
+  backdrop-filter:blur(5px);
+
+  transition:0.3s;
+}
+
+#laps li:hover{
+
+  transform:scale(1.02);
+}
+
+@media(max-width:500px){
+
+  .container{
+
+    width:90%;
+  }
+
+  .circle{
+
+    width:200px;
+    height:200px;
+  }
+
+  #display{
+
+    font-size:30px;
+  }
+}
